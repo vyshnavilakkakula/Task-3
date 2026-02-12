@@ -1,0 +1,67 @@
+
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Development Tasks</title>
+  <link rel="stylesheet" href="Task-3.css"/>
+</head>
+<body>
+
+<header>
+  <h1>My Web Project</h1>
+</header>
+
+<!-- CONTACT FORM -->
+<section>
+  <h2>Contact Form</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Enter Name" /><br><br>
+    <input type="email" id="email" placeholder="Enter Email" /><br><br>
+    <button type="submit">Submit</button><br><br>
+    <p id="formMsg"></p>
+  </form>
+</section>
+
+<!-- TODO LIST -->
+<section>
+  <h2>To-Do List</h2>
+  <input type="text" id="taskInput" placeholder="New task"/>
+  <button onclick="addTask()">Add</button>
+  <ul id="taskList"></ul>
+</section>
+
+<!-- QUIZ -->
+<section>
+  <h2>Simple Quiz</h2>
+  <p id="question"></p>
+  <button onclick="checkAnswer('a')">HTML</button>
+  <button onclick="checkAnswer('b')">Python</button>
+  <p id="quizResult"></p>
+</section>
+
+<!-- API DATA -->
+<section>
+  <h2>Random Joke (API)</h2>
+  <button onclick="getJoke()">Get Joke</button>
+  <p id="joke"></p>
+</section>
+
+<!-- PRODUCT FILTER -->
+<section>
+  <h2>Products</h2>
+  <select onchange="filterProducts(this.value)">
+    <option value="all">All</option>
+    <option value="low">Low Price</option>
+    <option value="high">High Price</option>
+  </select>
+
+  <div id="products">
+    <div class="product" data-price="low">Product ₹200</div>
+    <div class="product" data-price="high">Product ₹1200</div>
+  </div>
+</section>
+
+<script src="Task-3.js"></script>
+</body>
+</html>
